@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vanuj7962.github.io/CosmoDrive/sitemap.xml

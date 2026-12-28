@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=CosmoDrive
+Comment=Cloud storage backed by your Telegram account
+Exec="CosmoDrive"
+Icon=cosmodrive
+Categories=Network;FileTransfer;
+Terminal=false

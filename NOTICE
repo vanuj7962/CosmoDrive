@@ -1,0 +1,10 @@
+CosmoDrive
+Copyright 2026 Anuj
+
+CosmoDrive is a modified version of TeleDrive by Mahmud0808
+(https://github.com/Mahmud0808/TeleDrive), used under the Apache License 2.0.
+See the LICENSE file for the full licence text.
+
+Changes made in CosmoDrive include rebranding (name, icon, package and
+bundle identifiers), a refreshed default theme, and removal of the upstream
+project's donation, community and update links.
