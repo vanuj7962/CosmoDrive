@@ -1,6 +1,6 @@
-# CosmoDrive — Free Telegram Cloud Storage App
+# CosmoDrive by vanuj7962 — Free Telegram Cloud Storage App
 
-**Download:** https://vanuj7962.github.io/CosmoDrive/ · Android, Windows, macOS & Linux
+**Website:** [CosmoDrive by vanuj7962](https://vanuj7962.github.io/CosmoDrive/) · **Latest release:** [Download CosmoDrive](https://github.com/vanuj7962/CosmoDrive/releases/latest) · Android, Windows, macOS & Linux
 
 Your own free cloud drive, stored in a private Telegram channel. CosmoDrive turns your Telegram account into cloud storage and automatic file backup — an open-source Google Drive alternative with no server and no subscription.
 
