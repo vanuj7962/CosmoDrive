@@ -82,6 +82,4 @@ desktop apps, all browsing the same drive.
 
 ## Licence and attribution
 
-CosmoDrive is a modified version of
-[TeleDrive](https://github.com/Mahmud0808/TeleDrive) by Mahmud0808, used
-under the Apache License 2.0. See `LICENSE` and `NOTICE`.
+CosmoDrive is used under the Apache License 2.0. See `LICENSE` and `NOTICE`.
